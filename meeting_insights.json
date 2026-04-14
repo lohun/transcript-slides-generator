@@ -1,0 +1,59 @@
+{
+  "meeting_title": "Retail AI Automation Discovery Call",
+  "meeting_date": "May 22, 2024",
+  "participants": [
+    "Sarah Kim",
+    "Marcus Lee",
+    "Tina Patel",
+    "Alex Rivera"
+  ],
+  "executive_summary": "BrightLane Retail met with AI specialist Alex Rivera to discuss automating manual operational workflows, specifically weekly reporting and meeting management. The team aims to reduce the 25-30 hours spent monthly on manual data consolidation and improve decision-making through AI-synthesized insights and action-item tracking.",
+  "objectives": [
+    {
+      "objective": "Automate Weekly Operational Reporting",
+      "details": "Consolidate POS, ecommerce, and store manager notes into a synthesized leadership summary with prioritized red flags."
+    },
+    {
+      "objective": "Implement Meeting Intelligence",
+      "details": "Transcribe leadership calls and automatically extract action items and key decisions to ensure team accountability."
+    },
+    {
+      "objective": "Plan Phase 2 Customer Support Automation",
+      "details": "Develop a roadmap for triaging repetitive inquiries in Gorgias while maintaining brand voice and human oversight."
+    }
+  ],
+  "action_items": [
+    {
+      "action": "Propose a Proof of Concept (PoC) using historical meeting recordings and reports",
+      "owner": "Alex Rivera",
+      "deadline": "Next follow-up"
+    },
+    {
+      "action": "Provide lightweight architecture options and directional cost estimates",
+      "owner": "Alex Rivera",
+      "deadline": "Next follow-up"
+    },
+    {
+      "action": "Gather historical data and recordings for PoC testing",
+      "owner": "Marcus Lee",
+      "deadline": "TBD"
+    }
+  ],
+  "next_steps": [
+    "Alex to deliver a PoC proposal including risk assessment for transcript quality and data consistency.",
+    "Marcus to identify three recurring meetings to serve as the initial test case for the automation workflow.",
+    "Tina to document support taxonomy and common inquiry types for future Phase 2 planning."
+  ],
+  "key_decisions": [
+    "Phase 1 will focus exclusively on internal operations and meeting summaries to minimize risk before touching customer-facing channels.",
+    "All AI-generated outputs must undergo human review and approval before broad distribution.",
+    "The solution will prioritize integration with the existing Google Workspace ecosystem.",
+    "Software costs for the initial workflow should remain under $1,500 per month."
+  ],
+  "discussion_topics": [
+    "Operational friction in manual reporting and data silos (Shopify, Lightspeed, Gorgias).",
+    "Repetitive customer service volume and brand voice concerns.",
+    "Desired AI outputs: synthesized email summaries and editable slide decks.",
+    "Technical constraints: lack of internal engineers and preference for low-code/maintainable solutions."
+  ]
+}
